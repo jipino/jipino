@@ -1,114 +1,131 @@
 # Juan Ignacio Pino Valdés
 
-**Lead Data Scientist** | **ML Engineer** | **AI Specialist**
+**Lead Data Scientist** | **Machine Learning & Applied AI**
 
-Designing and deploying production-grade AI systems. Expertise in LLM fine-tuning, RAG pipelines, computer vision, and MLOps across AWS, Azure, and Databricks.
+Data scientist with a background in statistics, currently working on applied machine learning, computer vision, multimodal AI, and data platforms at Pontificia Universidad Católica de Chile.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/juanpino-data)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jipino@alumni.uc.cl)
-[![CV](https://img.shields.io/badge/CV-Download-2E75B6?style=for-the-badge)](https://github.com/jipino)
 
 ---
 
-## 🚀 About Me
+## About Me
 
-Data Scientist and ML Engineer with **3+ years** building end-to-end AI solutions at the intersection of **research** and **production**. Currently **Lead Data Scientist** at Pontificia Universidad Católica de Chile, architecting environmental data platforms and spearheading HPC/AI adoption.
+I am a **Lead Data Scientist at Pontificia Universidad Católica de Chile**, with an MSc in Statistics and experience developing applied machine learning and data solutions.
 
-My work spans:
-- **LLM Engineering**: Fine-tuning, RAG pipelines, multimodal models
-- **MLOps & Data Engineering**: Databricks, Apache Spark, Medallion architecture, automated pipelines
-- **Computer Vision**: Object detection, geospatial analysis, real-time monitoring
-- **Cloud Infrastructure**: AWS, Azure, GCP at scale
+My current work is focused on the intersection of **Machine Learning, Computer Vision, multimodal AI, and scientific data infrastructure**. I am particularly interested in applying these methods to environmental and scientific problems.
 
-I believe in **reproducible, high-impact** systems—statistical rigor meets cutting-edge AI deployment.
+Some of the areas I have worked on include:
+
+- **Computer Vision** — Object detection and wildlife monitoring using camera-trap imagery.
+- **Multimodal AI & NLP** — Multimodal document retrieval, embeddings, RAG, and language models.
+- **Machine Learning** — Classification, forecasting, feature engineering, model evaluation, and fine-tuning.
+- **Data & ML Platforms** — Databricks, MLflow, Apache Spark, Unity Catalog, and Medallion architectures.
+- **Scientific Data Infrastructure** — Environmental, geospatial, and sensor data pipelines.
+
+Most of my recent work has been developed as part of institutional and research projects at UC, so not all of the corresponding code can be made publicly available.
 
 ---
 
-## 🛠️ Technical Stack
+## Technical Stack
 
-**Programming Languages**
+**Programming**
+
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-CC2927?style=flat-square&logo=mysql&logoColor=white)
 ![R](https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white)
-![Julia](https://img.shields.io/badge/Julia-9558B2?style=flat-square&logo=julia&logoColor=white)
 ![Bash](https://img.shields.io/badge/Bash-121011?style=flat-square&logo=gnu-bash&logoColor=white)
 
 **Machine Learning & AI**
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
 ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
 ![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
 ![XGBoost](https://img.shields.io/badge/XGBoost-FF6B35?style=flat-square)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
 
-**Data Engineering & MLOps**
+**Data & MLOps**
+
 ![Databricks](https://img.shields.io/badge/Databricks-EB6B25?style=flat-square&logo=databricks&logoColor=white)
 ![Apache Spark](https://img.shields.io/badge/Apache%20Spark-E25A1C?style=flat-square&logo=apachespark&logoColor=white)
-![Airflow](https://img.shields.io/badge/Apache%20Airflow-017CEE?style=flat-square&logo=apache-airflow&logoColor=white)
+![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
 
-**Cloud & Infrastructure**
+**Cloud & Data Platforms**
+
 ![AWS](https://img.shields.io/badge/AWS-FF9900?style=flat-square&logo=amazon-aws&logoColor=white)
 ![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoft-azure&logoColor=white)
-![Google Cloud](https://img.shields.io/badge/Google%20Cloud-4285F4?style=flat-square&logo=google-cloud&logoColor=white)
 ![Microsoft Fabric](https://img.shields.io/badge/Microsoft%20Fabric-A4373A?style=flat-square)
 
-**Data Visualization & BI**
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=power-bi&logoColor=black)
-![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white)
+**Development**
 
-**Development Tools**
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37726?style=flat-square&logo=jupyter&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 
 ---
 
-## 📌 Featured Projects
+## Selected Work
 
-*Coming soon...* I'm actively building production-ready projects in ML engineering and data science. My repos showcase class materials, but I'm planning to publish:
+Much of my recent work has been developed within institutional or collaborative research projects and cannot be fully published as public repositories.
 
-- 🚀 **RAG Pipeline from Scratch** — End-to-end implementation with vector databases and LLM integration
-- 🎯 **MLOps Best Practices** — Model deployment, monitoring, and retraining automation
-- 📊 **Geospatial Data Cube** — STAC-based satellite imagery processing on AWS
-- 🤖 **Multimodal Fine-tuning** — Fine-tuned LLMs for production use cases
+Some representative areas include:
 
-**In the meantime**, check out my [academic repositories](https://github.com/jipino?tab=repositories) for coursework in Bayesian inference, spatial statistics, and ML fundamentals.
+### Wildlife Computer Vision
+Computer vision workflows for camera-trap imagery and wildlife monitoring, including object detection and adaptation of vision models to Chilean fauna.
 
----
+### Multimodal Information Retrieval
+Development of document retrieval pipelines combining visual and textual information, embeddings, and multimodal models for research and institutional data.
 
-## 🎯 Current Focus
+### Environmental Data Platforms
+Design and implementation of data pipelines for environmental monitoring, integrating heterogeneous data sources into cloud-based architectures using Databricks and Medallion patterns.
 
-- **Generative AI & LLMs** — Fine-tuning, RAG, multimodal systems
-- **Data Platforms** — Architecting scalable systems using Databricks & Microsoft Fabric
-- **Geospatial ML** — Large-scale satellite imagery processing and environmental monitoring
-- **Education** — Teaching Python, R, and Machine Learning to 100+ students annually at UC
+### Geospatial Data
+Work on data infrastructure and processing workflows for large-scale geospatial and satellite data.
 
----
+Public repositories currently contain mainly academic and teaching material. Additional code will be published when project and data restrictions allow it.
 
-## 🔗 Connect
-
-- **Professional**: [LinkedIn](https://linkedin.com/in/juanpino-data) | [Email](mailto:jipino@alumni.uc.cl)
-- **Location**: Santiago, Chile 🇨🇱
-- **Timezone**: America/Santiago (UTC-3 / UTC-4)
+[View public repositories](https://github.com/jipino?tab=repositories)
 
 ---
 
-## 📚 Education
+## Current Interests
 
-- **Diploma in Generative AI & Language Models** — CENIA (Graduated March 2026)
-- **MSc Statistics** — Pontificia Universidad Católica de Chile (Graduated 2024)
-- **BSc Statistics** — Pontificia Universidad Católica de Chile (Graduated 2022)
+My current technical and research interests include:
+
+- **Deep Learning**
+- **Computer Vision**
+- **Multimodal Learning**
+- **Vision-Language Models**
+- **Machine Learning Engineering**
+- **Scientific and Environmental AI**
+
+I am particularly interested in understanding how deep learning models learn representations and generalize across domains, while maintaining a strong connection between methodological development and real-world applications.
 
 ---
 
-## 🌿 Beyond Code
+## Teaching
 
-Ornithology • Nature & Conservation • Geospatial exploration • Travel to southern Chile & Patagonia • Hiking & bird watching • Powerlifting
+I have several years of experience as a Teaching Assistant at **Pontificia Universidad Católica de Chile**, supporting courses in statistics, statistical computing, and applied data analysis.
+
+I also teach topics related to **Neural Networks and Deep Learning**.
 
 ---
 
-*Last updated: April 2026*
+## Education
+
+- **Diploma in Generative AI & Language Models** — CENIA, 2026
+- **MSc in Statistics** — Pontificia Universidad Católica de Chile, 2024
+- **BSc in Statistics** — Pontificia Universidad Católica de Chile, 2022
+
+---
+
+## Connect
+
+- **LinkedIn:** [juanpino-data](https://linkedin.com/in/juanpino-data)
+- **Email:** jipino@alumni.uc.cl
+- **Location:** Santiago, Chile 🇨🇱
+
+---
+
+*Last updated: October 2026*
