@@ -1,8 +1,10 @@
 # Juan Ignacio Pino Valdés
 
-**Lead Data Scientist** | **Machine Learning & Applied AI**
+**AI/ML Engineer · Lead Data Scientist · Applied AI**
 
-Data scientist with a background in statistics, currently working on applied machine learning, computer vision, multimodal AI, and data platforms at Pontificia Universidad Católica de Chile.
+Data scientist and AI/ML engineer with an MSc in Statistics, working on computer vision, multimodal AI, LLMs, RAG, geospatial AI, and ML/data platforms.
+
+Currently Lead Data Scientist at Pontificia Universidad Católica de Chile, where I work on applied AI and scientific data initiatives across research and institutional projects.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/juanpino-data)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jipino@alumni.uc.cl)
@@ -11,19 +13,19 @@ Data scientist with a background in statistics, currently working on applied mac
 
 ## About Me
 
-I am a **Lead Data Scientist at Pontificia Universidad Católica de Chile**, with an MSc in Statistics and experience developing applied machine learning and data solutions.
+I am a Data Scientist and AI/ML Engineer with a background in statistics and experience developing applied machine learning solutions across academic and commercial environments.
 
-My current work is focused on the intersection of **Machine Learning, Computer Vision, multimodal AI, and scientific data infrastructure**. I am particularly interested in applying these methods to environmental and scientific problems.
+My current work focuses on the intersection of **Machine Learning, Computer Vision, multimodal AI, and scientific data infrastructure**. I am particularly interested in the application of these methods to scientific, environmental, and research problems.
 
-Some of the areas I have worked on include:
+My experience includes:
 
-- **Computer Vision** — Object detection and wildlife monitoring using camera-trap imagery.
-- **Multimodal AI & NLP** — Multimodal document retrieval, embeddings, RAG, and language models.
-- **Machine Learning** — Classification, forecasting, feature engineering, model evaluation, and fine-tuning.
-- **Data & ML Platforms** — Databricks, MLflow, Apache Spark, Unity Catalog, and Medallion architectures.
-- **Scientific Data Infrastructure** — Environmental, geospatial, and sensor data pipelines.
+- **Computer Vision:** Object detection, wildlife monitoring, vision models, and fine-tuning.
+- **Multimodal AI and NLP:** Multimodal document retrieval, embeddings, RAG, language models, and named entity recognition.
+- **Machine Learning:** Classification, forecasting, feature engineering, model evaluation, and model adaptation.
+- **ML and Data Platforms:** Databricks, MLflow, Apache Spark, Unity Catalog, distributed computing, and Medallion architectures.
+- **Scientific Data Infrastructure:** Environmental, geospatial, satellite, and sensor data pipelines.
 
-Most of my recent work has been developed as part of institutional and research projects at UC, so not all of the corresponding code can be made publicly available.
+Most of my recent work has been developed as part of institutional and collaborative research projects, so not all source code and data can be made publicly available.
 
 ---
 
@@ -31,100 +33,150 @@ Most of my recent work has been developed as part of institutional and research 
 
 **Programming**
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-CC2927?style=flat-square&logo=mysql&logoColor=white)
-![R](https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-121011?style=flat-square&logo=gnu-bash&logoColor=white)
+Python · SQL · R · Bash
 
-**Machine Learning & AI**
+**Machine Learning and Deep Learning**
 
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
-![XGBoost](https://img.shields.io/badge/XGBoost-FF6B35?style=flat-square)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+PyTorch · Scikit-learn · XGBoost · LightGBM · Transformers · NLP · Feature Engineering
 
-**Data & MLOps**
+**Computer Vision and Multimodal AI**
 
-![Databricks](https://img.shields.io/badge/Databricks-EB6B25?style=flat-square&logo=databricks&logoColor=white)
-![Apache Spark](https://img.shields.io/badge/Apache%20Spark-E25A1C?style=flat-square&logo=apachespark&logoColor=white)
-![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+YOLO · ColPali · Object Detection · Vision-Language Models · Fine-tuning · Multimodal Models
 
-**Cloud & Data Platforms**
+**Generative AI**
 
-![AWS](https://img.shields.io/badge/AWS-FF9900?style=flat-square&logo=amazon-aws&logoColor=white)
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoft-azure&logoColor=white)
-![Microsoft Fabric](https://img.shields.io/badge/Microsoft%20Fabric-A4373A?style=flat-square)
+LLMs · RAG · Embeddings · Semantic Retrieval · Vector Search · LangChain · NER
 
-**Development**
+**MLOps and Data Engineering**
 
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37726?style=flat-square&logo=jupyter&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white)
+MLflow · Docker · CI/CD · Apache Spark · Ray · Dask · Unity Catalog · Medallion Architecture
+
+**Cloud and Platforms**
+
+AWS · Azure · Azure AI Foundry · Databricks · Microsoft Fabric
+
+**Development and Data**
+
+Git/GitHub · Linux · PostgreSQL · FastAPI · Power BI
 
 ---
 
 ## Selected Work
 
-Much of my recent work has been developed within institutional or collaborative research projects and cannot be fully published as public repositories.
+### Computer Vision for Biodiversity Monitoring
 
-Some representative areas include:
+Working on computer vision pipelines for camera-trap biodiversity monitoring, including the adaptation and fine-tuning of vision models for the identification of Chilean wildlife and local environmental conditions.
 
-### Wildlife Computer Vision
-Computer vision workflows for camera-trap imagery and wildlife monitoring, including object detection and adaptation of vision models to Chilean fauna.
+This work combines image processing, model adaptation, data pipelines, and the evaluation of computer vision models in real-world environmental settings.
 
-### Multimodal Information Retrieval
-Development of document retrieval pipelines combining visual and textual information, embeddings, and multimodal models for research and institutional data.
+### Multimodal Research Document Retrieval
 
-### Environmental Data Platforms
-Design and implementation of data pipelines for environmental monitoring, integrating heterogeneous data sources into cloud-based architectures using Databricks and Medallion patterns.
+Designed and implemented a multimodal retrieval pipeline for more than **30,000 research documents**, combining ColPali and multimodal models for document retrieval with a custom territorial NER model for geographic entity extraction.
 
-### Geospatial Data
-Work on data infrastructure and processing workflows for large-scale geospatial and satellite data.
+The project integrates visual and textual information to support semantic retrieval across heterogeneous research documents.
 
-Public repositories currently contain mainly academic and teaching material. Additional code will be published when project and data restrictions allow it.
+### Semantic Matching with Embeddings
+
+Developed a semantic matching system using **BGE-M3 embeddings and cosine similarity** to classify publications, theses, and other institutional outputs across strategic research areas.
+
+### LLM Agents and RAG
+
+Developed LLM-based agents and RAG workflows using **LangChain, Azure AI Foundry, embeddings, and vector retrieval** for data ingestion, validation, information retrieval, and applied institutional use cases.
+
+### Scientific and Environmental Data Platforms
+
+Working on cloud-based data infrastructure for environmental and scientific research, integrating heterogeneous data sources using **Databricks, Apache Spark, Unity Catalog, Medallion architectures, and Microsoft Fabric**.
+
+This work includes environmental monitoring, geospatial data, sensor data, and infrastructure for collaborative research projects.
+
+### Previous Applied Machine Learning Work
+
+Previous industry projects include:
+
+- YOLO-based object detection for retail shelf monitoring.
+- Demand forecasting using Machine Learning, MLflow, and CI/CD.
+- Multimodal text and image analysis for fraud detection.
+- Fine-tuning of multilingual language models.
+- RAG systems combining LLMs and vector databases.
+- Clustering and segmentation models.
+- Time-series forecasting and optimization problems.
+
+Public repositories currently contain mainly academic and teaching material. Additional code will be published when project, data, and confidentiality restrictions allow it.
 
 [View public repositories](https://github.com/jipino?tab=repositories)
 
 ---
 
-## Current Interests
+## Research Interests
 
-My current technical and research interests include:
+My current research interests are centered on:
 
-- **Deep Learning**
-- **Computer Vision**
-- **Multimodal Learning**
-- **Vision-Language Models**
-- **Machine Learning Engineering**
-- **Scientific and Environmental AI**
+- Deep Learning
+- Computer Vision
+- Multimodal Learning
+- Vision-Language Models
+- Representation Learning
+- Generalization in Deep Learning
+- Machine Learning Engineering
+- AI for scientific and environmental applications
 
-I am particularly interested in understanding how deep learning models learn representations and generalize across domains, while maintaining a strong connection between methodological development and real-world applications.
+I am particularly interested in understanding how deep learning models learn representations and generalize across domains, especially in computer vision and multimodal settings.
+
+I am also interested in bridging methodological research with real-world applications, combining statistical foundations, machine learning, and scalable computational systems.
 
 ---
 
 ## Teaching
 
-I have several years of experience as a Teaching Assistant at **Pontificia Universidad Católica de Chile**, supporting courses in statistics, statistical computing, and applied data analysis.
+### Instructor | Duoc UC
 
-I also teach topics related to **Neural Networks and Deep Learning**.
+**MLT2202: Neural Networks and Deep Learning**  
+Data Science Engineering, School of Informatics and Telecommunications  
+2026 – Present
+
+Teaching neural networks and deep learning, with an emphasis on the connection between theoretical foundations and practical model development.
+
+### Teaching Assistant | Pontificia Universidad Católica de Chile
+
+2016 – Present
+
+Teaching experience across statistics, Machine Learning, Bayesian methods, spatial statistics, time series, statistical computing, and applied data analysis.
+
+My teaching emphasizes reproducibility, statistical reasoning, programming, and the connection between statistical foundations and applied Machine Learning.
 
 ---
 
 ## Education
 
-- **Diploma in Generative AI & Language Models** — CENIA, 2026
-- **MSc in Statistics** — Pontificia Universidad Católica de Chile, 2024
-- **BSc in Statistics** — Pontificia Universidad Católica de Chile, 2022
+- **MSc in Statistics**  
+  Pontificia Universidad Católica de Chile, 2024
+
+- **Diploma in Generative AI and Language Models**  
+  CENIA, 2026
+
+- **BSc in Statistics**  
+  Pontificia Universidad Católica de Chile, 2022
+
+---
+
+## Current Focus
+
+My current work and learning are focused on:
+
+- Computer Vision and Deep Learning
+- Multimodal and Vision-Language Models
+- Machine Learning Engineering and MLOps
+- Scientific and environmental AI
+- Scalable data and ML platforms
+- Applied AI research
 
 ---
 
 ## Connect
 
-- **LinkedIn:** [juanpino-data](https://linkedin.com/in/juanpino-data)
-- **Email:** jipino@alumni.uc.cl
-- **Location:** Santiago, Chile 🇨🇱
+**LinkedIn:** [juanpino-data](https://linkedin.com/in/juanpino-data)  
+**Email:** [jipino@alumni.uc.cl](mailto:jipino@alumni.uc.cl)  
+**Location:** Santiago, Chile
 
 ---
 
