@@ -47,4 +47,4 @@ Most of this work is institutional, so code and data are only public where allow
 
 ---
 
-*Last updated: December 2026 · Open to Senior/Lead Data Science and ML Engineering roles — remote or Santiago.*
+*Last updated: December 2026*
